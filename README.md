@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👨‍💻 Francisco Javier | Chief Architect @ RED XC
 
-<!--
-**ceoredxc/ceoredxc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **"Orquestando la Sinfonía del Poder en la Logística Global."**
 
-Here are some ideas to get you started:
+Arquitecto de sistemas especializado en la convergencia de infraestructuras críticas y soberanía tecnológica. Actualmente liderando el despliegue de **RED XC**, una matriz de inteligencia logística diseñada para la interoperabilidad predictiva entre los gigantes del sector marítimo y terrestre.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🏗️ Stack Tecnológico de RED XC
+* **Core Engine:** Procesamiento masivo de datos mediante arquitecturas **NVIDIA**.
+* **Cloud Ecosystem:** Infraestructura híbrida y redundante en **AWS** & **Google Cloud**.
+* **Security Layer:** Blindaje de red **Zero Trust** operado a través de **Cloudflare**.
+* **Connectivity:** Enlace global ininterrumpido mediante constelaciones **SpaceX Starlink**.
+
+### 🛠️ Proyectos Actuales
+* **[RedXC-Core]:** Motor híbrido de telemetría global (Edge-to-Cloud).
+* **[Sovereign-Auth-Bridge]:** Gestión avanzada de tokens **JWT** para interoperabilidad Tier 1.
+* **[Predictive-Route-Optimizer]:** Algoritmos de IA para la eliminación de cuellos de botella en tiempo real.
+
+---
+📫 **Contacto Estratégico:** [ceo@redxc.pro](mailto:ceo@redxc.pro)  
+🌐 **Matriz:** [redxc.pro](https://redxc.pro)
